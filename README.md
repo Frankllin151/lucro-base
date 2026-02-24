@@ -1,0 +1,5 @@
+- Criar sistema sob demanda
+- Faltar de organização 
+- Controle de gastos 
+- Melhoria da gestão 
+- proteger dados etc 
